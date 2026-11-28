@@ -50,7 +50,13 @@
   {
     "slug": "retatrutide",
     "name": "Retatrutide",
-    "rqs": 77,
+    "rqs": 82,
+    "grade": "Human RCT"
+  },
+  {
+    "slug": "carnosine",
+    "name": "Carnosine",
+    "rqs": 79,
     "grade": "Human RCT"
   },
   {
@@ -63,12 +69,6 @@
     "slug": "nmn",
     "name": "NMN",
     "rqs": 74,
-    "grade": "Human RCT"
-  },
-  {
-    "slug": "carnosine",
-    "name": "Carnosine",
-    "rqs": 73,
     "grade": "Human RCT"
   },
   {
