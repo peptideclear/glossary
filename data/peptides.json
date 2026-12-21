@@ -36,9 +36,21 @@
     "grade": "Human RCT"
   },
   {
+    "slug": "orforglipron",
+    "name": "Orforglipron",
+    "rqs": 89,
+    "grade": "Human RCT"
+  },
+  {
     "slug": "tesamorelin",
     "name": "Tesamorelin",
     "rqs": 88,
+    "grade": "Human RCT"
+  },
+  {
+    "slug": "mazdutide",
+    "name": "Mazdutide",
+    "rqs": 85,
     "grade": "Human RCT"
   },
   {
@@ -54,6 +66,12 @@
     "grade": "Human RCT"
   },
   {
+    "slug": "afamelanotide",
+    "name": "Afamelanotide",
+    "rqs": 79,
+    "grade": "Human RCT"
+  },
+  {
     "slug": "carnosine",
     "name": "Carnosine",
     "rqs": 79,
@@ -66,9 +84,27 @@
     "grade": "Human RCT"
   },
   {
+    "slug": "thymosin-beta-4",
+    "name": "Thymosin Beta-4",
+    "rqs": 75,
+    "grade": "Human RCT"
+  },
+  {
+    "slug": "vip",
+    "name": "VIP",
+    "rqs": 75,
+    "grade": "Human RCT"
+  },
+  {
     "slug": "nmn",
     "name": "NMN",
     "rqs": 74,
+    "grade": "Human RCT"
+  },
+  {
+    "slug": "ara-290",
+    "name": "ARA-290",
+    "rqs": 69,
     "grade": "Human RCT"
   },
   {
@@ -84,14 +120,14 @@
     "grade": "Human RCT"
   },
   {
-    "slug": "collagen-type-iii",
-    "name": "Collagen Type III",
+    "slug": "cagrilintide",
+    "name": "Cagrilintide",
     "rqs": 68,
     "grade": "Human RCT"
   },
   {
-    "slug": "cagrilintide",
-    "name": "Cagrilintide",
+    "slug": "collagen-type-iii",
+    "name": "Collagen Type III",
     "rqs": 68,
     "grade": "Human RCT"
   },
@@ -102,14 +138,14 @@
     "grade": "Human RCT"
   },
   {
-    "slug": "sermorelin",
-    "name": "Sermorelin",
+    "slug": "oxytocin",
+    "name": "Oxytocin",
     "rqs": 64,
     "grade": "Human RCT"
   },
   {
-    "slug": "oxytocin",
-    "name": "Oxytocin",
+    "slug": "sermorelin",
+    "name": "Sermorelin",
     "rqs": 64,
     "grade": "Human RCT"
   },
@@ -123,7 +159,7 @@
     "slug": "cerebrolysin",
     "name": "Cerebrolysin",
     "rqs": 62,
-    "grade": "Observational"
+    "grade": "Human RCT"
   },
   {
     "slug": "ghrp-2",
@@ -138,10 +174,22 @@
     "grade": "Human RCT"
   },
   {
+    "slug": "ll-37",
+    "name": "LL-37",
+    "rqs": 60,
+    "grade": "Human RCT"
+  },
+  {
     "slug": "ghk-cu",
     "name": "GHK-Cu",
     "rqs": 55,
     "grade": "Human RCT"
+  },
+  {
+    "slug": "klotho",
+    "name": "Klotho",
+    "rqs": 55,
+    "grade": "Animal / In Vitro"
   },
   {
     "slug": "palmitoyl-tripeptide-1",
@@ -153,7 +201,7 @@
     "slug": "ss-31",
     "name": "SS-31",
     "rqs": 50,
-    "grade": "Observational"
+    "grade": "Human RCT"
   },
   {
     "slug": "argireline",
@@ -198,33 +246,21 @@
     "grade": "Observational"
   },
   {
-    "slug": "tb-500",
-    "name": "TB-500",
-    "rqs": 41,
-    "grade": "Animal / In Vitro"
-  },
-  {
     "slug": "mots-c",
     "name": "MOTS-c",
     "rqs": 41,
     "grade": "Animal / In Vitro"
   },
   {
-    "slug": "ll-37",
-    "name": "LL-37",
-    "rqs": 60,
-    "grade": "Human RCT"
+    "slug": "tb-500",
+    "name": "TB-500",
+    "rqs": 41,
+    "grade": "Animal Only"
   },
   {
     "slug": "epitalon",
     "name": "Epitalon",
     "rqs": 39,
-    "grade": "Observational"
-  },
-  {
-    "slug": "melanotan-ii",
-    "name": "Melanotan II",
-    "rqs": 38,
     "grade": "Observational"
   },
   {
@@ -234,10 +270,10 @@
     "grade": "Human RCT"
   },
   {
-    "slug": "turkesterone",
-    "name": "Turkesterone",
-    "rqs": 37,
-    "grade": "Animal / In Vitro"
+    "slug": "melanotan-ii",
+    "name": "Melanotan II",
+    "rqs": 38,
+    "grade": "Observational"
   },
   {
     "slug": "dsip",
@@ -248,6 +284,12 @@
   {
     "slug": "humanin",
     "name": "Humanin",
+    "rqs": 37,
+    "grade": "Animal / In Vitro"
+  },
+  {
+    "slug": "turkesterone",
+    "name": "Turkesterone",
     "rqs": 37,
     "grade": "Animal / In Vitro"
   },
@@ -267,7 +309,7 @@
     "slug": "ipamorelin",
     "name": "Ipamorelin",
     "rqs": 35,
-    "grade": "Animal / In Vitro"
+    "grade": "Human RCT"
   },
   {
     "slug": "igf-1-lr3",
@@ -276,16 +318,22 @@
     "grade": "Animal / In Vitro"
   },
   {
+    "slug": "aod-9604",
+    "name": "AOD-9604",
+    "rqs": 33,
+    "grade": "Human RCT"
+  },
+  {
     "slug": "follistatin-344",
     "name": "Follistatin-344",
     "rqs": 33,
     "grade": "Animal / In Vitro"
   },
   {
-    "slug": "aod-9604",
-    "name": "AOD-9604",
+    "slug": "peg-mgf",
+    "name": "PEG-MGF",
     "rqs": 33,
-    "grade": "Observational"
+    "grade": "Animal / In Vitro"
   },
   {
     "slug": "dihexa",
@@ -309,12 +357,18 @@
     "slug": "bpc-157",
     "name": "BPC-157",
     "rqs": 20,
-    "grade": "Animal / In Vitro"
+    "grade": "Animal Only"
   },
   {
     "slug": "pda",
     "name": "PDA",
     "rqs": 19,
+    "grade": "Animal / In Vitro"
+  },
+  {
+    "slug": "cartalax",
+    "name": "Cartalax",
+    "rqs": 17,
     "grade": "Animal / In Vitro"
   },
   {
