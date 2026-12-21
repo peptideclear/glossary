@@ -5,16 +5,20 @@
   <url><loc>https://peptideclear.github.io/glossary/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://peptideclear.github.io/glossary/scoring-logs/</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://peptideclear.github.io/glossary/rqs-reference</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://peptideclear.github.io/glossary/directory.html</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
 
-  <!-- Compound scoring logs (55) -->
+  <!-- Compound scoring logs (64) -->
   <url><loc>https://peptideclear.github.io/glossary/scoring-logs/5-amino-1mq</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://peptideclear.github.io/glossary/scoring-logs/adamax</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://peptideclear.github.io/glossary/scoring-logs/afamelanotide</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://peptideclear.github.io/glossary/scoring-logs/aod-9604</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://peptideclear.github.io/glossary/scoring-logs/ara-290</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://peptideclear.github.io/glossary/scoring-logs/argireline</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://peptideclear.github.io/glossary/scoring-logs/bpc-157</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://peptideclear.github.io/glossary/scoring-logs/cagrilintide</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://peptideclear.github.io/glossary/scoring-logs/carnitine</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://peptideclear.github.io/glossary/scoring-logs/carnosine</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://peptideclear.github.io/glossary/scoring-logs/cartalax</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://peptideclear.github.io/glossary/scoring-logs/cerebrolysin</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://peptideclear.github.io/glossary/scoring-logs/cjc-1295</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://peptideclear.github.io/glossary/scoring-logs/collagen-type-i</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
@@ -37,17 +41,21 @@
   <url><loc>https://peptideclear.github.io/glossary/scoring-logs/igf-1-lr3</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://peptideclear.github.io/glossary/scoring-logs/ipamorelin</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://peptideclear.github.io/glossary/scoring-logs/kisspeptin-10</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://peptideclear.github.io/glossary/scoring-logs/klotho</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://peptideclear.github.io/glossary/scoring-logs/kpv</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://peptideclear.github.io/glossary/scoring-logs/leuphasyl</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://peptideclear.github.io/glossary/scoring-logs/ll-37</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://peptideclear.github.io/glossary/scoring-logs/mazdutide</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://peptideclear.github.io/glossary/scoring-logs/melanotan-ii</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://peptideclear.github.io/glossary/scoring-logs/mots-c</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://peptideclear.github.io/glossary/scoring-logs/nad-plus</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://peptideclear.github.io/glossary/scoring-logs/nmn</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://peptideclear.github.io/glossary/scoring-logs/orforglipron</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://peptideclear.github.io/glossary/scoring-logs/oxytocin</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://peptideclear.github.io/glossary/scoring-logs/palmitoyl-tripeptide-1</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://peptideclear.github.io/glossary/scoring-logs/pda</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://peptideclear.github.io/glossary/scoring-logs/pe-22-28</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://peptideclear.github.io/glossary/scoring-logs/peg-mgf</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://peptideclear.github.io/glossary/scoring-logs/pinealon</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://peptideclear.github.io/glossary/scoring-logs/pt-141</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://peptideclear.github.io/glossary/scoring-logs/retatrutide</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
@@ -60,10 +68,12 @@
   <url><loc>https://peptideclear.github.io/glossary/scoring-logs/tb-500</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://peptideclear.github.io/glossary/scoring-logs/tesamorelin</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://peptideclear.github.io/glossary/scoring-logs/thymosin-alpha-1</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://peptideclear.github.io/glossary/scoring-logs/thymosin-beta-4</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://peptideclear.github.io/glossary/scoring-logs/tirzepatide</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://peptideclear.github.io/glossary/scoring-logs/turkesterone</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://peptideclear.github.io/glossary/scoring-logs/vip</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
 
-  <!-- Vendor scoring logs (37) -->
+  <!-- Vendor scoring logs (53: 51 active + 2 archived) -->
   <url><loc>https://peptideclear.github.io/glossary/vendors/alpha-omega-peptides.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://peptideclear.github.io/glossary/vendors/apex-peptides.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://peptideclear.github.io/glossary/vendors/ascension-peptides.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
@@ -73,20 +83,35 @@
   <url><loc>https://peptideclear.github.io/glossary/vendors/biomax-peptides.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://peptideclear.github.io/glossary/vendors/biotech-peptides.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://peptideclear.github.io/glossary/vendors/blue-sky-peptide.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://peptideclear.github.io/glossary/vendors/bluum-peptides.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://peptideclear.github.io/glossary/vendors/cellvita-research-labs.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://peptideclear.github.io/glossary/vendors/certified-compounds.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://peptideclear.github.io/glossary/vendors/core-peptides.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://peptideclear.github.io/glossary/vendors/eternal-peptides.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://peptideclear.github.io/glossary/vendors/evolve-biopep.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://peptideclear.github.io/glossary/vendors/evolve-peptides.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://peptideclear.github.io/glossary/vendors/expert-peptide.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://peptideclear.github.io/glossary/vendors/ezpeps.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://peptideclear.github.io/glossary/vendors/felix-chemical-supply.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://peptideclear.github.io/glossary/vendors/genx-peptides.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://peptideclear.github.io/glossary/vendors/glacier-aminos.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://peptideclear.github.io/glossary/vendors/ion-peptides.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://peptideclear.github.io/glossary/vendors/klow-labs.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://peptideclear.github.io/glossary/vendors/limitless-life-nootropics.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://peptideclear.github.io/glossary/vendors/merit-sciences.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://peptideclear.github.io/glossary/vendors/mile-high-compounds.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://peptideclear.github.io/glossary/vendors/nexaph.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://peptideclear.github.io/glossary/vendors/nuscience-peptides.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://peptideclear.github.io/glossary/vendors/nuuvive.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://peptideclear.github.io/glossary/vendors/ouralus.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://peptideclear.github.io/glossary/vendors/penguin-peptides.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://peptideclear.github.io/glossary/vendors/pepsynth-labs.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://peptideclear.github.io/glossary/vendors/peptide-crafters.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://peptideclear.github.io/glossary/vendors/peptide-partners.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://peptideclear.github.io/glossary/vendors/peptide-pro.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://peptideclear.github.io/glossary/vendors/peptidology.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://peptideclear.github.io/glossary/vendors/peptime.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://peptideclear.github.io/glossary/vendors/peptyes.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://peptideclear.github.io/glossary/vendors/planet-peptide.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://peptideclear.github.io/glossary/vendors/polaris-peptides.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://peptideclear.github.io/glossary/vendors/precision-peptide-co.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
@@ -100,6 +125,7 @@
   <url><loc>https://peptideclear.github.io/glossary/vendors/swisschems.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://peptideclear.github.io/glossary/vendors/titan-peptide-lab.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://peptideclear.github.io/glossary/vendors/umbrella-labs.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://peptideclear.github.io/glossary/vendors/v8-peptides.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://peptideclear.github.io/glossary/vendors/verified-peptides.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
 
   <!-- Comparison pages (16) -->
