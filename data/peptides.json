@@ -6,6 +6,12 @@
     "grade": "Human RCT"
   },
   {
+    "slug": "oxytocin",
+    "name": "Oxytocin",
+    "rqs": 97,
+    "grade": "Human RCT"
+  },
+  {
     "slug": "thymosin-alpha-1",
     "name": "Thymosin Alpha-1",
     "rqs": 97,
@@ -102,6 +108,12 @@
     "grade": "Human RCT"
   },
   {
+    "slug": "ss-31",
+    "name": "SS-31",
+    "rqs": 76,
+    "grade": "Human RCT"
+  },
+  {
     "slug": "pt-141",
     "name": "PT-141",
     "rqs": 75,
@@ -144,12 +156,6 @@
     "grade": "Human RCT"
   },
   {
-    "slug": "nad-plus",
-    "name": "NAD+",
-    "rqs": 69,
-    "grade": "Human RCT"
-  },
-  {
     "slug": "sermorelin",
     "name": "Sermorelin",
     "rqs": 69,
@@ -172,12 +178,6 @@
     "name": "Hexarelin",
     "rqs": 65,
     "grade": "Observational"
-  },
-  {
-    "slug": "oxytocin",
-    "name": "Oxytocin",
-    "rqs": 64,
-    "grade": "Human RCT"
   },
   {
     "slug": "ll-37",
@@ -204,9 +204,9 @@
     "grade": "Human RCT"
   },
   {
-    "slug": "ss-31",
-    "name": "SS-31",
-    "rqs": 53,
+    "slug": "ipamorelin",
+    "name": "Ipamorelin",
+    "rqs": 54,
     "grade": "Human RCT"
   },
   {
@@ -240,6 +240,12 @@
     "grade": "Human RCT"
   },
   {
+    "slug": "nad-plus",
+    "name": "NAD+",
+    "rqs": 50,
+    "grade": "Human RCT"
+  },
+  {
     "slug": "mots-c",
     "name": "MOTS-c",
     "rqs": 47,
@@ -262,12 +268,6 @@
     "name": "Semax",
     "rqs": 41,
     "grade": "Observational"
-  },
-  {
-    "slug": "tb-500",
-    "name": "TB-500",
-    "rqs": 41,
-    "grade": "Animal Only"
   },
   {
     "slug": "epitalon",
@@ -318,10 +318,10 @@
     "grade": "Animal / In Vitro"
   },
   {
-    "slug": "ipamorelin",
-    "name": "Ipamorelin",
+    "slug": "tb-500",
+    "name": "TB-500",
     "rqs": 35,
-    "grade": "Human RCT"
+    "grade": "Animal / In Vitro"
   },
   {
     "slug": "aod-9604",
@@ -372,15 +372,15 @@
     "grade": "Animal / In Vitro"
   },
   {
-    "slug": "adamax",
-    "name": "Adamax",
-    "rqs": 11,
-    "grade": "Animal / In Vitro"
-  },
-  {
     "slug": "pinealon",
     "name": "Pinealon",
     "rqs": 10,
+    "grade": "Animal / In Vitro"
+  },
+  {
+    "slug": "adamax",
+    "name": "Adamax",
+    "rqs": 0,
     "grade": "Animal / In Vitro"
   }
 ]
