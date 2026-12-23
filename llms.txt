@@ -35,6 +35,7 @@ Scores each compound 0-100 across 7 dimensions:
 5. Funding Independence (10 pts) - degree of independence from commercial interest
 6. Population Diversity (5 pts) - breadth of trial participant demographics
 7. Researcher h-Index (5 pts) - academic standing of the lead researcher
+Each dimension takes one of the published tier values (no in-between scores). Journal Impact Factor and Researcher h-Index are read from the compound's anchor study: its most important primary study of the compound itself (largest or pivotal human trial, or the main study where only animal data exists). Papers on parent or related molecules do not count. Rubric v2, December 2026.
 
 Score bands: 80-100 Strong · 60-79 Moderate · 40-59 Limited · 20-39 Weak · 0-19 Insufficient
 
