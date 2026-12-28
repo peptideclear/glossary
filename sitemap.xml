@@ -3,7 +3,6 @@
 
   <!-- Hubs / reference -->
   <url><loc>https://scores.peptideclear.com/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://scores.peptideclear.com/scoring-logs/</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://scores.peptideclear.com/rqs-reference</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://scores.peptideclear.com/directory.html</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
 
@@ -74,59 +73,59 @@
   <url><loc>https://scores.peptideclear.com/scoring-logs/vip</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
 
   <!-- Vendor scoring logs (53: 51 active + 2 archived) -->
-  <url><loc>https://scores.peptideclear.com/vendors/alpha-omega-peptides.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://scores.peptideclear.com/vendors/apex-peptides.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://scores.peptideclear.com/vendors/ascension-peptides.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://scores.peptideclear.com/vendors/atomik-labz.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://scores.peptideclear.com/vendors/behemoth-labz.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://scores.peptideclear.com/vendors/biolongevity-labs.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://scores.peptideclear.com/vendors/biomax-peptides.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://scores.peptideclear.com/vendors/biotech-peptides.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://scores.peptideclear.com/vendors/blue-sky-peptide.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://scores.peptideclear.com/vendors/bluum-peptides.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://scores.peptideclear.com/vendors/cellvita-research-labs.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://scores.peptideclear.com/vendors/certified-compounds.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://scores.peptideclear.com/vendors/core-peptides.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://scores.peptideclear.com/vendors/eternal-peptides.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://scores.peptideclear.com/vendors/evolve-biopep.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://scores.peptideclear.com/vendors/evolve-peptides.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://scores.peptideclear.com/vendors/expert-peptide.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://scores.peptideclear.com/vendors/ezpeps.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://scores.peptideclear.com/vendors/felix-chemical-supply.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://scores.peptideclear.com/vendors/genx-peptides.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://scores.peptideclear.com/vendors/glacier-aminos.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://scores.peptideclear.com/vendors/ion-peptides.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://scores.peptideclear.com/vendors/klow-labs.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://scores.peptideclear.com/vendors/limitless-life-nootropics.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://scores.peptideclear.com/vendors/merit-sciences.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://scores.peptideclear.com/vendors/mile-high-compounds.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://scores.peptideclear.com/vendors/nexaph.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://scores.peptideclear.com/vendors/nuscience-peptides.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://scores.peptideclear.com/vendors/nuuvive.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://scores.peptideclear.com/vendors/ouralus.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://scores.peptideclear.com/vendors/penguin-peptides.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://scores.peptideclear.com/vendors/pepsynth-labs.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://scores.peptideclear.com/vendors/peptide-crafters.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://scores.peptideclear.com/vendors/peptide-partners.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://scores.peptideclear.com/vendors/peptide-pro.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://scores.peptideclear.com/vendors/peptidology.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://scores.peptideclear.com/vendors/peptime.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://scores.peptideclear.com/vendors/peptyes.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://scores.peptideclear.com/vendors/planet-peptide.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://scores.peptideclear.com/vendors/polaris-peptides.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://scores.peptideclear.com/vendors/precision-peptide-co.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://scores.peptideclear.com/vendors/protide-health.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://scores.peptideclear.com/vendors/purerawz.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://scores.peptideclear.com/vendors/rebirth-labs.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://scores.peptideclear.com/vendors/simple-peptides.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://scores.peptideclear.com/vendors/sko-compounds.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://scores.peptideclear.com/vendors/skye-peptides.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://scores.peptideclear.com/vendors/strate-labs.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://scores.peptideclear.com/vendors/swisschems.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://scores.peptideclear.com/vendors/titan-peptide-lab.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://scores.peptideclear.com/vendors/umbrella-labs.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://scores.peptideclear.com/vendors/v8-peptides.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://scores.peptideclear.com/vendors/verified-peptides.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://scores.peptideclear.com/vendors/alpha-omega-peptides</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://scores.peptideclear.com/vendors/apex-peptides</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://scores.peptideclear.com/vendors/ascension-peptides</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://scores.peptideclear.com/vendors/atomik-labz</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://scores.peptideclear.com/vendors/behemoth-labz</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://scores.peptideclear.com/vendors/biolongevity-labs</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://scores.peptideclear.com/vendors/biomax-peptides</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://scores.peptideclear.com/vendors/biotech-peptides</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://scores.peptideclear.com/vendors/blue-sky-peptide</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://scores.peptideclear.com/vendors/bluum-peptides</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://scores.peptideclear.com/vendors/cellvita-research-labs</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://scores.peptideclear.com/vendors/certified-compounds</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://scores.peptideclear.com/vendors/core-peptides</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://scores.peptideclear.com/vendors/eternal-peptides</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://scores.peptideclear.com/vendors/evolve-biopep</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://scores.peptideclear.com/vendors/evolve-peptides</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://scores.peptideclear.com/vendors/expert-peptide</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://scores.peptideclear.com/vendors/ezpeps</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://scores.peptideclear.com/vendors/felix-chemical-supply</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://scores.peptideclear.com/vendors/genx-peptides</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://scores.peptideclear.com/vendors/glacier-aminos</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://scores.peptideclear.com/vendors/ion-peptides</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://scores.peptideclear.com/vendors/klow-labs</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://scores.peptideclear.com/vendors/limitless-life-nootropics</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://scores.peptideclear.com/vendors/merit-sciences</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://scores.peptideclear.com/vendors/mile-high-compounds</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://scores.peptideclear.com/vendors/nexaph</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://scores.peptideclear.com/vendors/nuscience-peptides</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://scores.peptideclear.com/vendors/nuuvive</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://scores.peptideclear.com/vendors/ouralus</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://scores.peptideclear.com/vendors/penguin-peptides</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://scores.peptideclear.com/vendors/pepsynth-labs</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://scores.peptideclear.com/vendors/peptide-crafters</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://scores.peptideclear.com/vendors/peptide-partners</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://scores.peptideclear.com/vendors/peptide-pro</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://scores.peptideclear.com/vendors/peptidology</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://scores.peptideclear.com/vendors/peptime</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://scores.peptideclear.com/vendors/peptyes</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://scores.peptideclear.com/vendors/planet-peptide</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://scores.peptideclear.com/vendors/polaris-peptides</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://scores.peptideclear.com/vendors/precision-peptide-co</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://scores.peptideclear.com/vendors/protide-health</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://scores.peptideclear.com/vendors/purerawz</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://scores.peptideclear.com/vendors/rebirth-labs</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://scores.peptideclear.com/vendors/simple-peptides</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://scores.peptideclear.com/vendors/sko-compounds</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://scores.peptideclear.com/vendors/skye-peptides</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://scores.peptideclear.com/vendors/strate-labs</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://scores.peptideclear.com/vendors/swisschems</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://scores.peptideclear.com/vendors/titan-peptide-lab</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://scores.peptideclear.com/vendors/umbrella-labs</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://scores.peptideclear.com/vendors/v8-peptides</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://scores.peptideclear.com/vendors/verified-peptides</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
 
   <!-- Comparison pages (16) -->
   <url><loc>https://scores.peptideclear.com/compare/bpc-157-vs-tb-500</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
@@ -136,14 +135,14 @@
   <url><loc>https://scores.peptideclear.com/compare/pt-141-vs-melanotan-ii</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://scores.peptideclear.com/compare/recovery-peptides-compared</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://scores.peptideclear.com/compare/tirzepatide-vs-retatrutide</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://scores.peptideclear.com/compare/bpc-157-vendors.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://scores.peptideclear.com/compare/tb-500-vendors.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://scores.peptideclear.com/compare/ghk-cu-vendors.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://scores.peptideclear.com/compare/kpv-vendors.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://scores.peptideclear.com/compare/ipamorelin-vendors.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://scores.peptideclear.com/compare/cjc-1295-ipamorelin-blend-vendors.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://scores.peptideclear.com/compare/semaglutide-vendors.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://scores.peptideclear.com/compare/tirzepatide-vendors.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://scores.peptideclear.com/compare/retatrutide-vendors.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://scores.peptideclear.com/compare/bpc-157-vendors</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://scores.peptideclear.com/compare/tb-500-vendors</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://scores.peptideclear.com/compare/ghk-cu-vendors</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://scores.peptideclear.com/compare/kpv-vendors</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://scores.peptideclear.com/compare/ipamorelin-vendors</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://scores.peptideclear.com/compare/cjc-1295-ipamorelin-blend-vendors</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://scores.peptideclear.com/compare/semaglutide-vendors</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://scores.peptideclear.com/compare/tirzepatide-vendors</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://scores.peptideclear.com/compare/retatrutide-vendors</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
 
 </urlset>
